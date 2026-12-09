@@ -1,0 +1,5 @@
+program
+src/program
+*.exe
+*.out
+*.o

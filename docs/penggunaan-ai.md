@@ -1,5 +1,3 @@
-## 7. `docs/penggunaan-ai.md`
-
 ```markdown
 # Pernyataan Penggunaan AI
 

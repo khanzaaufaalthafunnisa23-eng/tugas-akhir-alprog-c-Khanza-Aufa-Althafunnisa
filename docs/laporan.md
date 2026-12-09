@@ -1,5 +1,3 @@
-## 4. `docs/laporan.md`
-
 ```markdown
 # Laporan Akhir: Sistem Pengingat Perawatan Hewan Peliharaan
 

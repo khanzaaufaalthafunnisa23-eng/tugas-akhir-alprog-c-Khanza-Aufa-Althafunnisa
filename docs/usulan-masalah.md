@@ -1,5 +1,3 @@
-## 2. `docs/usulan-masalah.md`
-
 ```markdown
 # Usulan Masalah: Sistem Pengingat Perawatan Hewan Peliharaan
 

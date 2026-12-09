@@ -39,3 +39,5 @@ Program berbasis terminal berbahasa C ini membantu mencatat jadwal perawatan hew
 - **Perintah Kompilasi:**
   ```bash
   gcc src/main.c -o program
+
+- [Folder Google Drive Dokumentasi & Demo Program](https://drive.google.com/drive/folders/110ya2lYJKbzy1NB2hZeVXcnG0K4TZ_Hy)
